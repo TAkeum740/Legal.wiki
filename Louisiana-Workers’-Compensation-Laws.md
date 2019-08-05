@@ -36,5 +36,5 @@ Yes. You can always settle your workers’ comp claim. However, this does not ne
 
 Keep in mind that even though you can settle your workers’ comp claim, you will still need it be approved by the court. To maximize your claim value, you should consult with a workers’ comp lawyer.
 
-Contact a Louisiana Workers’ Compensation Lawyer
-If you have been injured on the job, The Mahone Firm is here to help you with your case. Call (504) 564-7342 to discuss your claim with a [New Orleans injury lawyer](www.mahonefirm.com) today. There is no charge for a telephone consultation.
+Contact a [Louisiana Workers’ Compensation Lawyer] (www.mahonefirm.com)
+If you have been injured on the job, The Mahone Firm is here to help you with your case. Call (504) 564-7342 to discuss your claim with a New Orleans injury lawyer today. There is no charge for a telephone consultation.
